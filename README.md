@@ -4,6 +4,8 @@ An **agentic business development automation system** built with n8n that coordi
 
 The project demonstrates how AI agents can be combined with deterministic workflow automation to build a controlled, modular business process.
 
+> **Portfolio demo, not client work.** This system was built for learning and portfolio purposes. It was not built for, or run with, a paying client or real prospect data.
+
 > **Testing note:** The final end-to-end verification used a controlled prospect fixture so the orchestration, CRM creation, email drafting, structured output, and workflow routing could be tested reliably. Experimental live prospect research components were explored separately and are not presented as part of the final verified execution.
 
 ---
@@ -380,8 +382,10 @@ Therefore, the verified project demonstrates:
 - AI-generated personalized outreach
 - Gmail draft creation
 - Structured execution results
-- Conditional success/failure routing
+- Conditional routing (success path only)
 - Human-controlled outbound communication
+
+The workflow contains a failure branch, but **only the success path was run and verified**. The failure path, and how the system behaves with invalid, empty, or unexpected input, has not been tested yet. The results in this README come from a single controlled end-to-end run.
 
 Live prospect discovery through the experimental MCP/Firecrawl research path was **not verified as part of the final successful end-to-end execution** and is therefore not claimed as a completed production capability.
 
